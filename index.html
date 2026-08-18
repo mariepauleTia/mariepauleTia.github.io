@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Marie Paule Tia — Développeuse Full Stack</title>
+<title>Marie Paule Tia. Développeuse </title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -32,7 +32,7 @@
   .wrap{max-width:var(--maxw); margin:0 auto; padding:0 32px;}
   img{display:block; max-width:100%;}
 
-  /* ---------- NAV ---------- */
+  /* Barre  NAV */
   header{position:sticky; top:0; z-index:50; background:rgba(21,19,26,0.82); backdrop-filter:blur(8px); border-bottom:1px solid transparent; transition:border-color .3s ease;}
   header.scrolled{border-bottom-color:var(--line);}
   .navbar{max-width:var(--maxw); margin:0 auto; padding:24px 32px; display:flex; align-items:center; justify-content:space-between;}
@@ -54,7 +54,7 @@
 
   section{scroll-margin-top:90px;}
 
-  /* ---------- HERO ---------- */
+  /*  HERO  */
   .hero{padding:96px 0 120px;}
   .hero-grid{display:grid; grid-template-columns:1.3fr 0.9fr; gap:64px; align-items:center;}
   @media (max-width:820px){.hero-grid{grid-template-columns:1fr; gap:48px;} .hero-grid{direction:rtl;} .hero-grid > *{direction:ltr;}}
@@ -83,13 +83,13 @@
   .portrait-fallback .mono{font-family:var(--font-display); font-size:2.6rem; color:var(--ink-dim); letter-spacing:0.02em;}
   .portrait-fallback .txt{font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.06em; text-transform:uppercase;}
 
-  /* ---------- SECTION HEADS ---------- */
+  /* SECTION HEADS */
   .section-head{margin-bottom:56px; max-width:640px;}
   .section-head .eyebrow{margin-bottom:14px;}
   .section-head h2{font-family:var(--font-display); font-weight:500; font-size:clamp(1.7rem,3.4vw,2.3rem); margin:0; letter-spacing:-0.01em;}
   .section-head p{color:var(--ink-soft); margin:14px 0 0; font-size:1rem;}
 
-  /* ---------- PROJETS ---------- */
+  /*  PROJETS */
   .projects{padding:100px 0; background:var(--bg-alt);}
   .project-list{display:flex; flex-direction:column;}
   .card{
@@ -113,7 +113,7 @@
   .card:hover .card-arrow svg{transform:translateX(3px) translateY(-3px);}
   @media (max-width:760px){.card-arrow{display:none;}}
 
-  /* ---------- PARCOURS ---------- */
+  /*  PARCOURS  */
   .parcours{padding:100px 0;}
   .subhead{font-family:var(--font-mono); font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--ink-dim); margin:56px 0 28px; display:flex; align-items:center; gap:14px;}
   .subhead::after{content:""; flex:1; height:1px; background:var(--line);}
@@ -135,7 +135,7 @@
   .bars i{width:18px; height:3px; background:var(--line); display:inline-block;}
   .bars i.on{background:var(--accent);}
 
-  /* ---------- CONTACT ---------- */
+  /*  CONTACT  */
   .contact{padding:110px 0 120px; background:var(--bg-alt); text-align:center;}
   .contact .section-head{margin:0 auto 40px; text-align:center;}
   .contact .big-link{font-family:var(--font-display); font-size:clamp(1.6rem,4.2vw,2.4rem); font-weight:500; text-decoration:none; color:var(--ink); border-bottom:1px solid var(--line); padding-bottom:10px; transition:color .2s ease, border-color .2s ease; display:inline-block;}
@@ -167,15 +167,15 @@
 </header>
 
 <main>
-  <!-- ================= PROJETS / HERO ================= -->
+  <!--PROJETS / HERO  -->
   <section id="projets">
     <div class="wrap hero">
       <div class="hero-grid">
         <div>
-          <div class="eyebrow">Développeuse Full Stack — Abidjan, Côte d'Ivoire</div>
+          <div class="eyebrow">Développeuse d'application á Abidjan, Côte d'Ivoire</div>
           <h1 class="name">Marie Paule Tia,<br><em>développement &amp; data</em></h1>
           <p class="pitch">Diplômée en génie logiciel, je conçois des API REST sécurisées et des applications de monitoring qui donnent du sens aux données en temps réel. Rigueur, curiosité, et goût pour les interfaces claires.</p>
-          <p class="rhythm"><b>Candidate au Mastère IA, Big Data &amp; Développement</b> (IPSSI, rentrée 2026) — recherche une alternance au rythme de 3 semaines en entreprise / 1 semaine à l'école.</p>
+          <p class="rhythm"><b>Candidate au Mastère IA, Big Data &amp; Développement</b> (IPSSI, rentrée 2026) á la  recherche une alternance au rythme de 3 semaines en entreprise / 1 semaine à l'école.</p>
           <div class="cta-row">
             <a href="#parcours" class="btn btn-primary">Voir le parcours</a>
             <a href="#contact" class="btn btn-ghost">Me contacter</a>
@@ -186,12 +186,12 @@
           <div class="corner tl"></div>
           <div class="corner br"></div>
           <div class="portrait-box">
-            <!-- Remplace src par ta photo, ex: src="photo.jpg" -->
-            <img src="photo.jpg" alt="Photo de Marie Paule Tia"
+            
+            <img src="Photo-mariepauleTia.jpeg" alt="Photo de Marie Paule Tia"
                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
             <div class="portrait-fallback" style="display:flex;">
               <span class="mono">MPT</span>
-              <span class="txt">Ta photo ici</span>
+              <span class="txt">Photo Marie paule TIA</span>
             </div>
           </div>
         </div>
@@ -203,7 +203,7 @@
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow">Réalisations</div>
-        <h2>Projets menés en stage &amp; en autonomie</h2>
+        <h2>Projets menés en stage et en autonomie</h2>
         <p>Une sélection de projets représentatifs de mon travail sur des applications de monitoring, des API sécurisées et des interfaces logicielles. Visuels illustratifs.</p>
       </div>
 
@@ -222,7 +222,7 @@
             <span class="card-tag">GS2E · 2026</span>
             <h3>Dashboard data analyst temps réel</h3>
             <p>Tableau de bord de surveillance et de cohérence des données métier, avec visualisations Grafana intégrées en temps réel.</p>
-            <div class="stack"><span>ASP.NET Core</span><span>SQL Server</span><span>Grafana</span></div>
+            <div class="stack"><span>C# / ASP.NET </span><span>SQL Server</span><span>Grafana</span><span>HTML,CSS,JS</span></div>
           </div>
           <div class="card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div>
         </a>
@@ -282,6 +282,7 @@
               <text x="26" y="160" font-family="IBM Plex Mono, monospace" font-size="13" fill="#C9A24B">&lt;/section&gt;</text>
             </svg>
           </div>
+         
           <div class="card-body">
             <span class="card-tag">Projet personnel · 2026</span>
             <h3>Ce portfolio</h3>
@@ -290,17 +291,36 @@
           </div>
           <div class="card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div>
         </a>
+        
+        <div class="card-body">
+            <span class="card-tag">Projet personnel · 2026</span>
+            <h3>Logiciel de ...</h3>
+            <p>Conception et développement de ce site pour présenter mon parcours dans le cadre de ma recherche d'alternance en France.</p>
+            <div class="stack"><span>HTML / CSS</span><span>JavaScript</span><span>Design</span></div>
+          </div>
+          <div class="card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div>
+        </a>
+        
+        <div class="card-body">
+            <span class="card-tag">Projet personnel · 2026</span>
+            <h3>Logiciel de ...</h3>
+            <p>Conception et développement de ce site pour présenter mon parcours dans le cadre de ma recherche d'alternance en France.</p>
+            <div class="stack"><span>HTML / CSS</span><span>JavaScript</span><span>Design</span></div>
+          </div>
+          <div class="card-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></div>
+        </a>
+
 
       </div>
     </div>
   </section>
 
-  <!-- ================= PARCOURS ================= -->
+  <!--  PARCOURS  -->
   <section id="parcours" class="parcours">
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow">Parcours</div>
-        <h2>Formations &amp; expériences</h2>
+        <h2>Formations et expériences</h2>
         <p>Un parcours en génie logiciel, complété par des stages en développement full stack et monitoring de données.</p>
       </div>
 
@@ -383,7 +403,7 @@
     </div>
   </section>
 
-  <!-- ================= CONTACT ================= -->
+  <!--  CONTACT -->
   <section id="contact" class="contact">
     <div class="wrap">
       <div class="section-head">
@@ -407,7 +427,7 @@
 <footer>
   <div class="wrap" style="display:flex; justify-content:space-between; width:100%; flex-wrap:wrap; gap:8px;">
     <span>© 2026 Marie Paule Tia</span>
-    <span>Conçu &amp; développé à Abidjan</span>
+    <span>Conçu et développé par Marie Paule Tia</span>
   </div>
 </footer>
 
